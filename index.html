@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- fontawesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- tailwind css  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>To Do Lists</title>
+</head>
+<body class="bg-slate-900">
+    <div class="w-screen h-[100vh] flex justify-center items-center">
+        <!-- main box  -->
+        <div class="w-[95%] border border-2 border-gray-700 rounded-sm text-white mx-auto md:w-1/2 ">
+            <!-- for inputbox  -->
+          <div class="border border-2 border-gray-700 m-2 rounded-sm">
+           <form action="" method="" class="flex justify-center items-center px-2">
+             <input type="text" class="w-full p-2 focus:outline-none" id="notemsg" placeholder="Add a note">
+             <button type="submit" class="bg-blue-300 px-2 py-1 border-blue-500 cursor-pointer"><i class="fa-solid fa-paper-plane"></i></button>
+           </form>
+          </div>
+          <!-- display box  -->
+          <div class="border border-2 border-gray-700 m-2 p-2 rounded-sm" id="displayBox">
+           <!-- <div class="flex gap-5 m-3 py-3 border-b border-b-2 border-slate-800 md:justify-between">
+             <input
+          type="checkbox"
+          class="appearance-none w-6 h-6 border-2 border-gray-400 rounded-full checked:bg-green-500 checked:border-green-400 transition-all duration-100 cursor-pointer"
+        >
+            <h2>hello</h2>
+               <div class="hidden md:block">
+                <button class="bg-rose-400 border border-2 border-rose-300 rounded-sm mx-1 px-1 hover:bg-rose-600 transition-all duration-200 " onClick="deleteBtn()">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+                <button class="bg-blue-400 border border-2 border-blue-300 rounded-sm mx-1 px-1 hover:bg-blue-600 transition-all duration-200 ">
+                   <i class="fa-solid fa-pen-to-square"></i>
+                </button>
+            </div>
+          </div> -->
+          <!-- <div class="flex gap-5 m-3 py-3 border-b border-b-2 border-slate-800 md:justify-between">
+             <input
+          type="checkbox"
+          class="appearance-none w-6 h-6 border-2 border-gray-400 rounded-full checked:bg-green-500 checked:border-green-400 transition-all duration-100 cursor-pointer"
+        >
+            <h2>hello</h2>
+            <div class="hidden md:block">
+                <button class="bg-rose-400 border border-2 border-rose-300 rounded-sm mx-1 px-1 hover:bg-rose-600 transition-all duration-200 ">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+                <button class="bg-blue-400 border border-2 border-blue-300 rounded-sm mx-1 px-1 hover:bg-blue-600 transition-all duration-200 ">
+                   <i class="fa-solid fa-pen-to-square"></i>
+                </button>
+            </div>
+          </div> -->
+          
+        </div>
+    </div>
+
+
+    <!-- datefns lib  -->
+     <script src="./firebase.js" type="module"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/date-fns@3.6.0/cdn.min.js"></script>
+    
+    <script src="./app.js"  type="module"></script>
+</body>
+</html>
